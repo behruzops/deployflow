@@ -1,0 +1,17 @@
+﻿Copyright (c) 2026 Behruz Shuxratov
+
+All rights reserved.
+
+This repository contains documentation and pre-built container images only.
+The source code is NOT published.
+
+You MAY:
+  - Pull and run the published Docker image for personal evaluation.
+  - Reference this project in talks, articles, and portfolios with attribution.
+
+You MAY NOT:
+  - Redistribute, sublicense, or re-package the image.
+  - Reverse-engineer the image to extract source code.
+  - Use the image in a commercial product without a written license from the author.
+
+For a commercial license, contact: behruzshuxratov58@gmail.com

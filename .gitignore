@@ -1,0 +1,9 @@
+﻿# Keep only docs + screenshots + compose in this repo.
+src/
+node_modules/
+dist/
+build/
+*.tar
+*.zip
+.env
+.env.*

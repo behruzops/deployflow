@@ -1,0 +1,24 @@
+# DeployFlow — CI/CD pipeline visualizer
+# `docker compose up -d` then open http://localhost:8090
+#
+# NOTE: Source code is NOT in this repository — see LICENSE.
+
+services:
+  deployflow:
+    image: behruzops/deployflow:latest
+    container_name: deployflow
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
+      GITHUB_APP_ID: ${GITHUB_APP_ID:-}
+      GITHUB_APP_KEY: ${GITHUB_APP_KEY:-}
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+    volumes:
+      # Docker socket so DeployFlow can drive container builds locally
+      - /var/run/docker.sock:/var/run/docker.sock
+      - deployflow_data:/var/lib/deployflow
+
+volumes:
+  deployflow_data:
